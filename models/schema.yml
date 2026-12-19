@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: stg_subscriptions
+    description: One row per subscription, typed and renamed.
+    columns:
+      - name: subscription_id
+        tests: [unique, not_null]
+  - name: stg_payments
+    description: One row per payment attempt.
+    columns:
+      - name: payment_id
+        tests: [unique, not_null]
+      - name: subscription_id
+        tests:
+          - relationships: {to: ref('stg_subscriptions'), field: subscription_id}
+  - name: int_successful_payments
+    description: Payments with status SUCCESS.
+  - name: fct_monthly_mrr
+    description: Monthly recurring revenue per account.
+    columns:
+      - name: account_id
+        tests: [not_null]
