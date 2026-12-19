@@ -1,6 +1,6 @@
 # dbt Data Warehouse Transformation Layer on Snowflake
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 A three-layer dbt project (staging, intermediate, marts) with schema tests and a project linter that enforces the layering rules in CI.
 
